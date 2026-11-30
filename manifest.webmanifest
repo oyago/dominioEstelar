@@ -1,0 +1,15 @@
+{
+  "name": "Dominio Estelar",
+  "short_name": "Dominio",
+  "description": "Estrategia espacial por turnos: un jugador contra la IA.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070b18",
+  "theme_color": "#0b1020",
+  "lang": "es",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

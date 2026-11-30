@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Dominio Estelar</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app" hidden>
+    <header id="top">
+      <div class="top-row">
+        <select id="planetSel" aria-label="Planeta"></select>
+        <span id="turnChip" class="chip"></span>
+        <button id="menuBtn" class="icon-btn" aria-label="Menú">☰</button>
+      </div>
+      <div id="resBar" class="res-bar"></div>
+      <div id="alertBar" class="alert-bar" hidden></div>
+    </header>
+    <main id="view"></main>
+    <button id="endTurn" class="end-turn">Terminar turno ▶</button>
+    <nav id="tabs"></nav>
+  </div>
+
+  <div id="start" class="start" hidden></div>
+  <div id="modal" class="modal" hidden><div class="modal-box" id="modalBox"></div></div>
+  <div id="toast" class="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
