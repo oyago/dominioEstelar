@@ -1,6 +1,6 @@
 // Service worker: permite jugar sin conexión una vez instalada la app.
-const CACHE = 'dominio-estelar-v1';
-const FILES = ['./', './index.html', './css/style.css', './js/data.js', './js/engine.js', './js/ai.js', './js/ui.js', './manifest.webmanifest', './icon.svg'];
+const CACHE = 'dominio-estelar-v2';
+const FILES = ['./', './index.html', './css/style.css', './js/data.js', './js/engine.js', './js/ai.js', './js/ui.js', './manifest.webmanifest', './icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-180.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))));
